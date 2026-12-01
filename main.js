@@ -165,19 +165,8 @@ function handleSubmit(e) {
   if (waLinkField) waLinkField.value = waLinkParaLubie;
   if (origemField) origemField.value = origem;
 
-  var fd = new URLSearchParams();
-  fd.append('form-name', 'agendamento');
-  fd.append('nome', nome);
-  fd.append('whatsapp', wa);
-  fd.append('link_whatsapp', waLinkParaLubie);
-  fd.append('origem', origem);
-  if (ft.gclid) fd.append('gclid', ft.gclid);
-  if (idade)  fd.append('idade', idade);
-  if (motivo) fd.append('motivo', motivo);
-  if (bairro) fd.append('bairro', bairro);
-  if (msg)    fd.append('mensagem', msg);
-  fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: fd.toString() })
-    .catch(function (err) { console.warn('Netlify form:', err); });
+  // (envio para Netlify Forms removido em 01/12/2026 — site migrou para GitHub Pages;
+  //  o lead segue pelo WhatsApp e a conversão do Google Ads é disparada acima)
 
   if (btn) {
     btn.textContent = '✅ Abrindo WhatsApp…';

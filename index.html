@@ -635,12 +635,10 @@
       </div>
       <div class="contato__form">
         <p class="form-title">Agende sua consulta gratuita</p>
-        <form onsubmit="handleSubmit(event)" name="agendamento" data-netlify="true" netlify-honeypot="bot-field">
+        <form onsubmit="handleSubmit(event)" name="agendamento">
           <!-- Netlify Forms: campos ocultos obrigatórios -->
-          <input type="hidden" name="form-name" value="agendamento">
           <input type="hidden" name="link_whatsapp" id="f-wa-link">
           <input type="hidden" name="origem" id="f-origem">
-          <p style="display:none"><input name="bot-field"></p>
           <div class="form-group">
             <label>Nome completo *</label>
             <input type="text" id="f-nome" name="nome" placeholder="Seu nome" required/>

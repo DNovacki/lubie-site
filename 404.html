@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Página não encontrada | Lubie Aparelhos Auditivos</title>
   <meta name="robots" content="noindex, follow"/>
+  <script>
+    (function(){
+      var p = location.pathname.replace(/\/+$/, '') || '/';
+      var wix = 'https://blog.lubieaparelhosauditivos.com.br';
+      if (/^\/(blog|post|service-page)\//.test(p) || p === '/agenda-online' || p === '/blog-feed.xml') {
+        location.replace(wix + location.pathname + location.search); return;
+      }
+      var m = {"sobre-nos": "/sobre.html", "fale-conosco": "/contato.html", "agendamento": "/contato.html", "agendar": "/contato.html", "agendar-consulta": "/contato.html", "aparelhos-auditivos": "/aparelhos.html", "aparelho-auditivo": "/aparelhos.html", "produtos": "/aparelhos.html", "marcas": "/aparelhos.html", "tecnologia": "/aparelhos.html", "servicos": "/sobre.html", "servico": "/sobre.html", "depoimentos": "/sobre.html", "avaliacoes": "/sobre.html", "faq": "/#faq", "duvidas": "/#faq", "home": "/", "inicio": "/"};
+      var k = p.replace(/^\//, '').replace(/\.html$/, '').toLowerCase();
+      if (m[k]) location.replace(m[k] + location.search);
+    })();
+  </script>
   <link rel="canonical" href="https://lubieaparelhosauditivos.com.br/"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
