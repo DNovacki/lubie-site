@@ -151,6 +151,7 @@ function handleSubmit(e) {
   if (bairro) texto += '*Bairro/Cidade:* ' + bairro + '\n';
   if (msg)    texto += '*Observação:* ' + msg + '\n';
 
+  if (window.lubieRef) texto += window.lubieRef();
   var waLink = 'https://wa.me/554132057295?text=' + encodeURIComponent(texto);
 
   var waNumCliente = wa.replace(/\D/g, '').replace(/^0+/, '');
